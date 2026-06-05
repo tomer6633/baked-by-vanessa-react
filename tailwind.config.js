@@ -1,0 +1,1 @@
+export default{content:["./index.html","./src/**/*.{js,ts,jsx,tsx}"],theme:{extend:{fontFamily:{heading:["Oswald","sans-serif"]},colors:{primary:"#C96480",dark:"#2d1b20",muted:"#fdf8f5",border:"#f0e5e9",foreground:"#2d1b20"}}}}
